@@ -1,0 +1,72 @@
+{
+  "page": "大A師兄 陳杉榕 個人品牌網頁",
+  "intro": [
+    "這一頁的性質：一位從銷售講台走進山林、以種樹與公益回饋社會的長者的個人品牌頁，給想認識他、與他合作的朋友看，希望讓人感到溫暖、踏實、充滿善意。",
+    "所以畫風選：暖色透明水彩，疊上淡淡的木刻版畫紋理，因為水彩的透光感像陽光穿過樹林，木刻紋理呼應沉香木與年輪。主色：森林綠 #2E5E3A、沉香琥珀 #A8642A、米白 #FBF5E9，點綴陽光金與一點愛心紅。"
+  ],
+  "images": [
+    {
+      "id": "IMG-001",
+      "section": "生活事蹟・早年 HP 工程師",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "prompt": "A gentle 1990s office interior: a young Taiwanese engineer in a neat shirt works intently at a beige CRT computer on a tidy desk with circuit diagrams, while soft shadows of tree leaves fall through the window beside him, hinting at the forests in his future. Painted in warm transparent watercolor layered with a faint woodcut-print texture, sunlight filtering through like light through a forest canopy, subtle tree-ring and agarwood-grain motifs; palette of forest green #2E5E3A, agarwood amber #A8642A and cream #FBF5E9, with touches of sunlight gold and a hint of heart red. Clearly an illustration, not a photograph, not a vintage photo. No text, no letters, no logos, no signage anywhere in the image. Aspect ratio 4:3.",
+      "note_zh": "1990 年代辦公室，年輕工程師在電腦前，窗外有樹影。"
+    },
+    {
+      "id": "IMG-002",
+      "section": "生活事蹟・2010 銷售講台",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "prompt": "A passionate speaker, a cheerful Taiwanese man in his mid-forties with short dark-grey hair, often wearing a white mandarin-collar shirt, stands on a stage with one arm raised energetically, facing a packed hall of attentive, smiling trainees seen from behind, warm stage light spilling over the audience. Painted in warm transparent watercolor layered with a faint woodcut-print texture, sunlight filtering through like light through a forest canopy, subtle tree-ring and agarwood-grain motifs; palette of forest green #2E5E3A, agarwood amber #A8642A and cream #FBF5E9, with touches of sunlight gold and a hint of heart red. Clearly an illustration, not a photograph, not a vintage photo. No text, no letters, no logos, no signage anywhere in the image. Aspect ratio 4:3.",
+      "note_zh": "講台上充滿熱情的講師面對滿場學員。"
+    },
+    {
+      "id": "IMG-003",
+      "section": "專長・臟腑歸元身心調養",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "prompt": "A quiet, sunlit classroom with wooden floors: several adults sit upright on cushions with eyes closed, breathing calmly and resting their hands on their abdomen, warm golden light streaming through tall windows, a thin curl of incense smoke rising in the corner. Painted in warm transparent watercolor layered with a faint woodcut-print texture, sunlight filtering through like light through a forest canopy, subtle tree-ring and agarwood-grain motifs; palette of forest green #2E5E3A, agarwood amber #A8642A and cream #FBF5E9, with touches of sunlight gold and a hint of heart red. Clearly an illustration, not a photograph, not a vintage photo. No text, no letters, no logos, no signage anywhere in the image. Aspect ratio 4:3.",
+      "note_zh": "安靜的課堂，學員閉眼調息，暖光。"
+    },
+    {
+      "id": "IMG-004",
+      "section": "生活事蹟・2014 夫妻回鄉種樹",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference": "無",
+      "prompt": "On a sunny green hillside in the Taiwanese countryside, a middle-aged couple kneel side by side planting young tree saplings in fresh soil; the husband is a cheerful Taiwanese man in his early fifties with short dark-grey hair, often wearing a white mandarin-collar shirt, the wife wears a sun hat; two simple lunch boxes and a water bottle rest on the grass beside them, long rows of newly planted seedlings stretching behind. Painted in warm transparent watercolor layered with a faint woodcut-print texture, sunlight filtering through like light through a forest canopy, subtle tree-ring and agarwood-grain motifs; palette of forest green #2E5E3A, agarwood amber #A8642A and cream #FBF5E9, with touches of sunlight gold and a hint of heart red. Clearly an illustration, not a photograph, not a vintage photo. No text, no letters, no logos, no signage anywhere in the image. Aspect ratio 16:9.",
+      "note_zh": "一對中年夫妻在山坡上種樹苗，旁邊放著便當，陽光。"
+    },
+    {
+      "id": "IMG-005",
+      "section": "公益・您消費我捐錢",
+      "type": "概念",
+      "ratio": "1:1",
+      "reference": "無",
+      "prompt": "A symbolic circular composition: one hand holds out a paper shopping bag, and from the bag a flowing ribbon of warm light curves around the frame, sprouting small red hearts and green tree seedlings that return as a full circle of giving, suggesting that every purchase becomes a donation. Painted in warm transparent watercolor layered with a faint woodcut-print texture, sunlight filtering through like light through a forest canopy, subtle tree-ring and agarwood-grain motifs; palette of forest green #2E5E3A, agarwood amber #A8642A and cream #FBF5E9, with touches of sunlight gold and a hint of heart red. Clearly an illustration, not a photograph, not a vintage photo. No text, no letters, no logos, no signage anywhere in the image. Aspect ratio 1:1.",
+      "note_zh": "一隻手把購物袋遞出，另一端長出愛心與樹苗的循環意象。"
+    },
+    {
+      "id": "IMG-006",
+      "section": "公益・種樹降溫",
+      "type": "概念",
+      "ratio": "1:1",
+      "reference": "無",
+      "prompt": "Two cupped hands gently hold a small green tree seedling with soil, held up toward the viewer; behind it a softly glowing Earth is wrapped in lush forest, cool blue-green tones calming the warm amber sky to suggest a cooling planet. Painted in warm transparent watercolor layered with a faint woodcut-print texture, sunlight filtering through like light through a forest canopy, subtle tree-ring and agarwood-grain motifs; palette of forest green #2E5E3A, agarwood amber #A8642A and cream #FBF5E9, with touches of sunlight gold and a hint of heart red. Clearly an illustration, not a photograph, not a vintage photo. No text, no letters, no logos, no signage anywhere in the image. Aspect ratio 1:1.",
+      "note_zh": "手心捧著小樹苗，背後是降溫的地球與森林。"
+    },
+    {
+      "id": "IMG-007",
+      "section": "生活事蹟・2025 閉關靜心",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference": "無",
+      "prompt": "Inside a simple wooden mountain lodge, a cheerful Taiwanese man in his late fifties with short dark-grey hair, often wearing a white mandarin-collar shirt sits cross-legged in peaceful meditation with eyes closed beside an open window looking onto misty green mountains; his mobile phone rests face-down in a small woven basket set aside on the floor, morning light and a faint wisp of incense in the air. Painted in warm transparent watercolor layered with a faint woodcut-print texture, sunlight filtering through like light through a forest canopy, subtle tree-ring and agarwood-grain motifs; palette of forest green #2E5E3A, agarwood amber #A8642A and cream #FBF5E9, with touches of sunlight gold and a hint of heart red. Clearly an illustration, not a photograph, not a vintage photo. No text, no letters, no logos, no signage anywhere in the image. Aspect ratio 4:3.",
+      "note_zh": "山間民宿木屋，一人靜坐冥想，手機放在一旁的籃子裡。"
+    }
+  ]
+}
