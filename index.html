@@ -406,6 +406,15 @@ section{scroll-margin-top:84px;position:relative}
 .to-top.show{opacity:1;visibility:visible;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important}}
 noscript p{background:#FFF7E6;border:1px dashed var(--amber-l);padding:1rem 1.2rem;border-radius:14px}
+.stk-sec{margin-bottom:2.6rem}
+.stk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.stk-item{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;text-align:center;text-decoration:none;color:var(--ink);transition:transform .2s}
+.stk-item:hover{transform:translateY(-4px)}
+.stk-item img{width:100%;aspect-ratio:1/1;object-fit:contain;display:block}
+.stk-item span{display:block;margin-top:.5rem;font-size:1.05rem;font-weight:700;color:var(--green-d)}
+.stk-btn{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:1.2rem;padding:.9rem 2rem;border-radius:999px;text-decoration:none}
+.stk-btn:hover{background:#b92824}
+@media(max-width:700px){.stk-grid{grid-template-columns:repeat(2,1fr);gap:.8rem}}
 </style>
 </head>
 <body>
@@ -833,6 +842,12 @@ noscript p{background:#FFF7E6;border:1px dashed var(--amber-l);padding:1rem 1.2r
           <li><b>合法開立發票</b><span class="when">平台只收認證費、系統使用費與行銷服務費</span></li>
         </ul>
       </article>
+    </div>
+    <div class="stk-sec" id="stickers">
+      <h3 class="foot-title" style="font-size:1.5rem;margin-top:0">支持愛心消費，做一張自己的貼紙</h3>
+      <p class="sec-lead" style="margin-bottom:1.4rem">六種風格任你挑，換上自己的名字、頭銜與照片，就能做出專屬的「支持百萬人愛心消費運動」貼紙，分享給身邊的人。</p>
+      <div class="stk-grid"><a class="stk-item" href="https://event.bymyway.com/curated/stickerkit/" target="_blank" rel="noopener"><img src="img/sticker-1.webp" alt="愛心貼紙「晨光金・圓形徽章」範例" loading="lazy"><span>晨光金・圓形徽章</span></a><a class="stk-item" href="https://event.bymyway.com/curated/stickerkit/" target="_blank" rel="noopener"><img src="img/sticker-2.webp" alt="愛心貼紙「手繪水彩・清新綠系」範例" loading="lazy"><span>手繪水彩・清新綠系</span></a><a class="stk-item" href="https://event.bymyway.com/curated/stickerkit/" target="_blank" rel="noopener"><img src="img/sticker-3.webp" alt="愛心貼紙「美式漫畫・波普」範例" loading="lazy"><span>美式漫畫・波普</span></a><a class="stk-item" href="https://event.bymyway.com/curated/stickerkit/" target="_blank" rel="noopener"><img src="img/sticker-4.webp" alt="愛心貼紙「Q版可愛・粉彩」範例" loading="lazy"><span>Q版可愛・粉彩</span></a><a class="stk-item" href="https://event.bymyway.com/curated/stickerkit/" target="_blank" rel="noopener"><img src="img/sticker-5.webp" alt="愛心貼紙「古典油畫・典藏」範例" loading="lazy"><span>古典油畫・典藏</span></a><a class="stk-item" href="https://event.bymyway.com/curated/stickerkit/" target="_blank" rel="noopener"><img src="img/sticker-6.webp" alt="愛心貼紙「現代扁平幾何」範例" loading="lazy"><span>現代扁平幾何</span></a></div>
+      <p style="text-align:center;margin-top:1.4rem"><a class="stk-btn" href="https://event.bymyway.com/curated/stickerkit/" target="_blank" rel="noopener">我也要做自己的貼紙 →</a></p>
     </div>
     <h3 class="foot-title" style="font-size:1.5rem">三階段推進</h3>
     <ol class="steps" style="margin-bottom:2.4rem">
